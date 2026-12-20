@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="Официальный сайт киберспортивной команды по Counter-Strike 2.">
+  <title>AXYRO — Counter-Strike 2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="На главную">
+      <img class="brand-logo" src="axyro-logo.png" alt="Логотип AXYRO">
+      <span class="brand-name" data-team-name>AXYRO</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="navigation" id="navigation" aria-label="Основная навигация">
+      <button class="nav-link active" data-tab="home">Главная</button>
+      <button class="nav-link" data-tab="roster">Состав</button>
+      <button class="nav-link" data-tab="results">Результаты</button>
+      <a class="nav-apply" id="applyLink" href="#" target="_blank" rel="noopener noreferrer">Подать заявку <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page active" id="home" aria-labelledby="heroTitle">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> COUNTER-STRIKE 2 · ESPORTS</div>
+          <p class="hero-kicker">НЕ ПРОСТО ИГРА. НАША ДИСЦИПЛИНА.</p>
+          <h1 id="heroTitle">BUILT TO<br><span>COMPETE.</span></h1>
+          <p class="hero-description">Мы строим команду, которая стремится к большему. Здесь появится история, принципы и характер нашей организации.</p>
+          <div class="hero-actions">
+            <button class="button button-primary" data-go="roster">Наш состав <span>→</span></button>
+            <button class="button button-quiet" data-go="results">Результаты <span>↗</span></button>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-ring ring-one"></div>
+          <div class="art-ring ring-two"></div>
+          <div class="art-cross">+</div>
+          <div class="art-word">T<span>.</span></div>
+          <div class="art-caption">FOCUSED ON THE NEXT LEVEL</div>
+          <div class="art-index">EST. 20XX</div>
+        </div>
+      </div>
+      <div class="home-bottom">
+        <div><span class="small-label">OUR MINDSET</span><strong>DISCIPLINE. TEAMWORK. RESULT.</strong></div>
+        <span class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></span>
+      </div>
+    </section>
+
+    <section class="page" id="roster" aria-labelledby="rosterTitle">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">THE PEOPLE BEHIND THE TAG</div>
+          <h2 id="rosterTitle">НАШ <span>СОСТАВ</span></h2>
+        </div>
+        <p>Пять игроков. Одна команда.<br>Профили и роли пока обозначены как шаблоны.</p>
+      </div>
+      <div class="roster-grid" id="rosterGrid"></div>
+    </section>
+
+    <section class="page" id="results" aria-labelledby="resultsTitle">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">PROGRESS IS PROOF</div>
+          <h2 id="resultsTitle">НАШИ <span>РЕЗУЛЬТАТЫ</span></h2>
+        </div>
+        <p>Матчи, турниры и достижения.<br>Здесь будет история выступлений команды.</p>
+      </div>
+      <div class="results-empty">
+        <div class="empty-symbol">0<span>:</span>0</div>
+        <div class="eyebrow">THE FIRST CHAPTER IS WAITING</div>
+        <h3>ИСТОРИЯ ЕЩЁ ПИШЕТСЯ.</h3>
+        <p>Когда появятся первые официальные матчи и турниры, мы добавим их сюда.</p>
+      </div>
+      <div class="results-note"><span class="status-dot"></span> РЕЗУЛЬТАТЫ БУДУТ ОБНОВЛЯТЬСЯ</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><img class="brand-logo" src="axyro-logo.png" alt="Логотип AXYRO"><span class="brand-name" data-team-name>AXYRO</span></a>
+    <span>© <span id="year"></span> AXYRO. ALL RIGHTS RESERVED.</span>
+    <span class="footer-game">COUNTER-STRIKE 2</span>
+  </footer>
+
+  <dialog class="player-dialog" id="playerDialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Закрыть">×</button>
+    <div class="eyebrow">PLAYER PROFILE</div>
+    <div class="dialog-number" id="dialogNumber">01</div>
+    <h3 id="dialogNick">PLAYER NAME</h3>
+    <div class="role-pill" id="dialogRole">ROLE</div>
+    <p id="dialogBio">Краткое описание игрока появится здесь.</p>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
