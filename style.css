@@ -192,3 +192,27 @@ h1 span { color: var(--blue-bright); }
   .player-dialog[open] p, .player-dialog.is-closing,
   .player-dialog.is-closing::backdrop { animation: none !important; }
 }
+
+/* News feed and application page */
+.news-section { padding: 18px 0 88px; }
+.news-heading { padding-top: 54px; }
+.news-card { position: relative; margin: 30px 0 0; padding: 30px 34px; border: 1px solid var(--line); background: linear-gradient(115deg, rgba(17,29,50,.92), rgba(10,17,30,.82)); overflow: hidden; }
+.news-card::after { content: ''; position: absolute; width: 180px; height: 180px; right: -75px; top: -90px; border: 1px solid rgba(75,145,255,.2); border-radius: 50%; box-shadow: 0 0 0 24px rgba(75,145,255,.025), 0 0 0 48px rgba(75,145,255,.02); pointer-events: none; }
+.news-meta { color: var(--blue-bright); font-size: 9px; font-weight: 800; letter-spacing: .16em; }
+.news-card h3 { margin: 22px 0 10px; font-size: clamp(22px, 3vw, 32px); letter-spacing: -.04em; }
+.news-card p { max-width: 650px; color: var(--muted); font-size: 13px; line-height: 1.8; }
+.news-link { margin-top: 12px; padding: 0; border: 0; background: none; color: #dce8fb; font-size: 11px; font-weight: 700; cursor: pointer; }
+.news-link span { margin-left: 14px; color: var(--blue-bright); }
+.application-options { display: grid; gap: 12px; padding: 34px 0 16px; }
+.application-card { min-height: 100px; display: grid; grid-template-columns: 145px 1fr 30px; align-items: center; gap: 20px; padding: 22px 26px; border: 1px solid var(--line); background: linear-gradient(110deg, rgba(17,29,50,.9), rgba(10,17,30,.8)); color: var(--text); text-decoration: none; transition: border-color .2s, transform .2s, background .2s; }
+.application-card:hover { border-color: rgba(75,145,255,.65); transform: translateX(4px); background: rgba(22,42,72,.8); }
+.application-index { color: var(--blue-bright); font-size: 9px; font-weight: 800; letter-spacing: .16em; }
+.application-card strong { font-size: 15px; }
+.application-arrow { justify-self: end; color: var(--blue-bright); font-size: 22px; }
+.application-note { color: var(--muted); font-size: 11px; line-height: 1.7; padding-bottom: 55px; }
+@media (max-width: 650px) {
+  .application-card { grid-template-columns: 1fr 24px; gap: 10px; padding: 20px; }
+  .application-index { grid-column: 1 / -1; }
+  .application-card strong { font-size: 13px; }
+  .news-card { padding: 24px 20px; }
+}

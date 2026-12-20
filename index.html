@@ -27,7 +27,7 @@
       <button class="nav-link active" data-tab="home">Главная</button>
       <button class="nav-link" data-tab="roster">Состав</button>
       <button class="nav-link" data-tab="results">Результаты</button>
-      <a class="nav-apply" id="applyLink" href="#" target="_blank" rel="noopener noreferrer">Подать заявку <span>↗</span></a>
+      <button class="nav-link" data-tab="applications">Заявки</button>
     </nav>
   </header>
 
@@ -57,6 +57,18 @@
         <div><span class="small-label">OUR MINDSET</span><strong>DISCIPLINE. TEAMWORK. RESULT.</strong></div>
         <span class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></span>
       </div>
+      <section class="news-section" aria-labelledby="newsTitle">
+        <div class="section-heading news-heading">
+          <div><div class="eyebrow">LATEST UPDATES</div><h2 id="newsTitle">ЛЕНТА <span>НОВОСТЕЙ</span></h2></div>
+          <p>Новости и объявления<br>организации AXYRO.</p>
+        </div>
+        <article class="news-card">
+          <div class="news-meta"><span class="status-dot"></span> НАБОР · AXYRO</div>
+          <h3>Идет набор в основной состав</h3>
+          <p>AXYRO открывает набор игроков в основной состав. Подробности и условия участия — в разделе «Заявки».</p>
+          <button class="news-link" data-go="applications">Подробнее о заявках <span>→</span></button>
+        </article>
+      </section>
     </section>
 
     <section class="page" id="roster" aria-labelledby="rosterTitle">
@@ -68,6 +80,19 @@
         <p>Пять игроков. Одна команда.<br>Профили и роли пока обозначены как шаблоны.</p>
       </div>
       <div class="roster-grid" id="rosterGrid"></div>
+    </section>
+
+    <section class="page" id="applications" aria-labelledby="applicationsTitle">
+      <div class="section-heading">
+        <div><div class="eyebrow">JOIN THE ORGANIZATION</div><h2 id="applicationsTitle">ПОДАТЬ <span>ЗАЯВКУ</span></h2></div>
+        <p>Выбери направление, в котором<br>хочешь присоединиться к AXYRO.</p>
+      </div>
+      <div class="application-options">
+        <a class="application-card" href="https://docs.google.com/forms/d/e/1FAIpQLScAr3U4SjlLw9qKSd6b6Xu-vriFJB-b_RHq1pMWZ8lm8mKa1w/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer"><span class="application-index">01 / PLAYER</span><strong>Подать заявку на вступление в состав</strong><span class="application-arrow">↗</span></a>
+        <a class="application-card" href="https://docs.google.com/forms/d/e/1FAIpQLSdHIftZuh287Gb2D9h29NDDJmmMEiBGCdyYOfvOwTE-FGXo0Q/viewform?usp=dialog" target="_blank" rel="noopener noreferrer"><span class="application-index">02 / COACH</span><strong>Подать заявку на роль тренера</strong><span class="application-arrow">↗</span></a>
+        <a class="application-card" href="https://docs.google.com/forms/d/e/1FAIpQLSdhjIJqAMmZ-gNR76a8l2mRJrZ3PAUZs0etZzNKTY95MfZcVg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer"><span class="application-index">03 / PRACTICE</span><strong>Подать заявку на прак</strong><span class="application-arrow">↗</span></a>
+      </div>
+      <p class="application-note">Выберите направление и заполните соответствующую заявку. Для каждой роли предусмотрена отдельная анкета.</p>
     </section>
 
     <section class="page" id="results" aria-labelledby="resultsTitle">

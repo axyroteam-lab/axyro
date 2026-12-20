@@ -21,15 +21,6 @@ document.querySelectorAll("[data-team-name]").forEach(el => el.textContent = SIT
 document.title = `${SITE_CONFIG.teamName} — Counter-Strike 2`;
 document.getElementById("year").textContent = new Date().getFullYear();
 
-const applyLink = document.getElementById("applyLink");
-if (SITE_CONFIG.applicationFormUrl) {
-  applyLink.href = SITE_CONFIG.applicationFormUrl;
-} else {
-  applyLink.addEventListener("click", event => {
-    event.preventDefault();
-    alert("Сначала добавь ссылку на Google Form в файле script.js.");
-  });
-}
 
 function showPage(pageId) {
   pages.forEach(page => page.classList.toggle("active", page.id === pageId));
@@ -40,6 +31,11 @@ function showPage(pageId) {
 }
 
 navLinks.forEach(link => link.addEventListener("click", () => showPage(link.dataset.tab)));
+document.querySelectorAll(".brand").forEach(brand => brand.addEventListener("click", event => {
+  event.preventDefault();
+  showPage("home");
+  history.replaceState(null, "", "#home");
+}));
 document.querySelectorAll("[data-go]").forEach(button => button.addEventListener("click", () => showPage(button.dataset.go)));
 
 menuToggle.addEventListener("click", () => {
